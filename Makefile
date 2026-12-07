@@ -6,7 +6,7 @@ CFLAGS = -O2 -G0 -Wall -Wextra
 CXXFLAGS = $(CFLAGS)
 ASFLAGS = $(CFLAGS)
 
-LIBS = -lpspdebug -lpspdisplay -lpspctrl -lpspkernel
+LIBS = -lpspgu -lpspgum -lpspdebug -lpspdisplay -lpspctrl -lpspkernel
 
 EXTRA_TARGETS = EBOOT.PBP
 PSP_EBOOT_TITLE = Road Dash PSP
