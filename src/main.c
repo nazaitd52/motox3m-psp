@@ -108,7 +108,7 @@ static void render(void){
  sceGuFinish();sceGuSync(0,0);sceDisplayWaitVblankStart();sceGuSwapBuffers();
 }
 static void update(void){
- int i;scroll=(scroll+speed)%58;if(speed<7)speed++;
+ int i;scroll=(scroll+speed)%58;if(speed<7&&score>=speed*100)speed++;
  for(i=0;i<NR;i++){rivals[i].y+=speed;if(rivals[i].y>300){rivals[i].y=-35-(score%3)*55;rivals[i].lane=(rivals[i].lane+1+(score%2))%3;score+=10;if(score>=500)state=3;}
  if(rivals[i].y>185&&rivals[i].y<250&&rivals[i].lane==lane)state=2;}
 }
