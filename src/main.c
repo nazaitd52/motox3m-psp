@@ -57,6 +57,7 @@ static void glyph(wchar_t c,unsigned char*p){
  case L'Х':case L'X':p[0]=17;p[1]=17;p[2]=10;p[3]=4;p[4]=10;p[5]=17;p[6]=17;break;
  case L'Ч':p[0]=17;p[1]=17;p[2]=17;p[3]=15;p[4]=1;p[5]=1;p[6]=1;break;
  case L'Ш':p[0]=21;p[1]=21;p[2]=21;p[3]=21;p[4]=21;p[5]=21;p[6]=31;break;
+ case L'Щ':p[0]=21;p[1]=21;p[2]=21;p[3]=21;p[4]=21;p[5]=31;p[6]=1;break;
  case L'Ы':p[0]=17;p[1]=17;p[2]=29;p[3]=21;p[4]=21;p[5]=29;p[6]=17;break;
  case L'Ь':p[0]=16;p[1]=16;p[2]=30;p[3]=17;p[4]=17;p[5]=17;p[6]=30;break;
  case L'Я':p[0]=15;p[1]=17;p[2]=17;p[3]=15;p[4]=5;p[5]=9;p[6]=17;break;
@@ -94,7 +95,7 @@ static void menu(void){
  rect(60,35,360,132,0xff33383d);rect(68,43,344,116,0xff555a60);
  text(L"MOTO DASH",119,62,4,0xffffd84a);
  text(L"НАЖМИ X ДЛЯ СТАРТА",102,124,2,0xffffffff);
- text(L"СТАРТ",210,204,2,0xffffffff);text(L"ВЫХОД: START",180,239,1,0xffeeeeee);
+ text(L"ВЛЕВО ВПРАВО",180,157,1,0xffeeeeee);text(L"СТАРТ",210,204,2,0xffffffff);text(L"ВЫХОД: START",180,239,1,0xffeeeeee);
  bike(1,181,0xff28b9e8);
 }
 static void render(void){
