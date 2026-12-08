@@ -1,4 +1,4 @@
-name: Build PSP homebrew
+name: Build MOTO DASH for PSP
 
 on:
   push:
@@ -15,8 +15,11 @@ jobs:
         uses: actions/checkout@v4
       - name: Build EBOOT
         run: make
-      - name: Upload EBOOT
+      - name: Upload PSP package
         uses: actions/upload-artifact@v4
         with:
-          name: Road-Dash-PSP
-          path: EBOOT.PBP
+          name: MOTO-DASH-PSP
+          path: |
+            EBOOT.PBP
+            README.md
+            assets/README.md
